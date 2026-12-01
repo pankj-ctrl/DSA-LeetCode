@@ -10,6 +10,7 @@
 | [0078-subsets](https://github.com/pankj-ctrl/DSA-LeetCode/tree/master/0078-subsets) |
 | [0162-find-peak-element](https://github.com/pankj-ctrl/DSA-LeetCode/tree/master/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/pankj-ctrl/DSA-LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0485-max-consecutive-ones](https://github.com/pankj-ctrl/DSA-LeetCode/tree/master/0485-max-consecutive-ones) |
 | [1901-find-a-peak-element-ii](https://github.com/pankj-ctrl/DSA-LeetCode/tree/master/1901-find-a-peak-element-ii) |
 | [1929-concatenation-of-array](https://github.com/pankj-ctrl/DSA-LeetCode/tree/master/1929-concatenation-of-array) |
 | [2643-row-with-maximum-ones](https://github.com/pankj-ctrl/DSA-LeetCode/tree/master/2643-row-with-maximum-ones) |
